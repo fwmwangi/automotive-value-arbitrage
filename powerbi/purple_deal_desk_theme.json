@@ -1,0 +1,85 @@
+{
+  "name": "Kenya Auto Deal Desk - Deep Purple Executive",
+  "dataColors": [
+    "#5A2DA8",
+    "#9B5DE5",
+    "#2D1457",
+    "#D8BBFF",
+    "#6E6A7C",
+    "#7B4BC2",
+    "#B68EF0",
+    "#43207D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2D1457",
+  "tableAccent": "#5A2DA8",
+  "good": "#5A2DA8",
+  "neutral": "#6E6A7C",
+  "bad": "#E63946",
+  "maximum": "#2D1457",
+  "center": "#D8BBFF",
+  "minimum": "#E63946",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2D1457"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2D1457"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2D1457"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#6E6A7C"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D8BBFF" } },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": { "solid": { "color": "#F8F7FC" } },
+            "foreground": { "solid": { "color": "#2D1457" } },
+            "border": { "solid": { "color": "#D8BBFF" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F8F7FC" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    }
+  }
+}
